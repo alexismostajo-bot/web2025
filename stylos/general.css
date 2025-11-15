@@ -1,0 +1,52 @@
+body {
+  background: #401955;
+  color: #ffffff;
+}
+a {
+  color: rgb(255, 255, 255);
+}
+
+header {
+  background: #000000;
+  text-align: center;
+  border-radius: 30px;
+}
+
+nav a {
+  margin: 2%;
+}
+
+nav img {
+    width: 10%;
+  border-radius: 100px 90px;
+  border:solid white;
+}
+
+footer{
+  padding: 1%;
+  background-color: black;
+  color: white;
+  text-align: center;
+}
+footer img{
+  width: 10%;
+  border-radius: 40%;
+  margin-left: 2%;
+}
+
+.seccion-contacto{                                                                      /* acaempieza contacto */
+background: #EEAECA;
+background: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+
+}
+
+.div-contacto{
+  display: inline-block;
+  
+}       
+.hola {
+ width: 10%;
+ height: 10%;
+ object-fit: cover;
+ border-radius: 20%;
+}                                                  /* aca termina contacto */
